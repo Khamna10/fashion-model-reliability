@@ -10,7 +10,8 @@ A small study of how three simple models behave on clothing images when the imag
 - 3 random seeds per model
 
 ## Results
-![results](results.png)
+<img width="1089" height="390" alt="image" src="https://github.com/user-attachments/assets/18256c08-6419-4e33-850f-f886ea700906" />
+
 
 - On clean images the three models were within about 2 percentage points, with the Neural Net slightly ahead.
 - As noise increased, Logistic Regression degraded the least and Random Forest the most.
